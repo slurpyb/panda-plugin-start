@@ -1,6 +1,6 @@
 {
     "name": "@slurpyb/panda-plugin-start",
-    "version": "0.0.1",
+    "version": "1.0.0",
     "description": "Panda Plugin",
     "author": "Jordan Sweeting <slurpyb@fastmail.com>",
     "type": "module",
